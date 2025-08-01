@@ -1,0 +1,17 @@
+# Temporary files
+favicon-temp.txt
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Dependencies (if any)
+node_modules/
+
+# Build outputs (if any)
+dist/
+build/

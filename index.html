@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="favicon.png">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Personal Image Section -->
+            <div class="nav-profile">
+                <a href="#hero" class="profile-link">
+                    <img src="img/working1.jpg" alt="Profile Picture" class="profile-image" id="profile-image">
+                </a>
+                <span class="profile-name" id="profile-name">Loading...</span>
+            </div>
+            
+            <!-- Navigation Buttons -->
+            <div class="nav-buttons">
+                <button class="nav-btn" id="about-btn">About</button>
+                <button class="nav-btn" id="projects-btn">Projects</button>
+                <button class="nav-btn" id="contact-btn">Contact</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <section id="hero" class="hero-section">
+            <h1 id="hero-title">Loading...</h1>
+            <img id="hero-image" src="img/vicky.jpg" alt="Hero Image" class="hero-image">
+            <p id="hero-subtitle">Loading...</p>
+            <div class="hero-description-panel">
+                <p id="hero-description">Loading...</p>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <h2>My Projects</h2>
+            <div class="projects-table-container">
+                <table class="projects-table">
+                    <thead>
+                        <tr>
+                            <th>Project Name</th>
+                            <th>Company Logo</th>
+                            <th>Year</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody id="projects-table-body">
+                        <!-- Projects will be loaded here by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
